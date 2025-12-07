@@ -1,4 +1,3 @@
-Welcome to the Final-Project wiki!
 # Smart Office Management – Final Project
 
 Welcome to the final project for the IDB-BISEW course: **Smart Office Management**.
@@ -27,3 +26,14 @@ All the code for this project is hosted here to demonstrate best coding practice
 ---
 
 *Developed as part of the IDB-BISEW course final project on Smart Office Management.*
+
+---
+
+## 📄 Footer
+
+> **Author:** fwnoman219-cyber  
+> **Course:** IDB-BISEW  
+> **Repository:** [fwnoman219-cyber/Final-Project](https://github.com/fwnoman219-cyber/Final-Project)  
+> **Date:** December 2025  
+
+*For questions or contributions, please refer to the repository’s Issues or Discussions sections.*
